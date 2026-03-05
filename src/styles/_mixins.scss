@@ -1,0 +1,8 @@
+@mixin card-hover($lift: 2px, $shadow: (0 4px 16px var(--color-shadow))) {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-#{$lift});
+    box-shadow: #{$shadow};
+  }
+}

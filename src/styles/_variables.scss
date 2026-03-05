@@ -1,0 +1,128 @@
+// =============================================================================
+// Central Color Variables
+// All colors used throughout the application are defined here.
+// =============================================================================
+
+:root {
+  // ---------------------------------------------------------------------------
+  // Brand Colors
+  // ---------------------------------------------------------------------------
+  --color-brand-dark: #1e3a5f;
+  --color-brand-primary: #2563eb;
+  --color-brand-purple: #7c3aed;
+  --color-brand-emerald: #10b981;
+  --color-brand-amber: #f59e0b;
+  --color-brand-red: #ef4444;
+
+  // ---------------------------------------------------------------------------
+  // Neutral Colors
+  // ---------------------------------------------------------------------------
+  --color-white: #ffffff;
+  --color-gray: #6b7280;
+  --color-surface-ground: #f8f9fa;
+  --color-text-primary: #1a1a2e;
+  --color-border: #e5e7eb;
+
+  // ---------------------------------------------------------------------------
+  // Shadow & Overlay Colors
+  // ---------------------------------------------------------------------------
+  --color-shadow: rgba(0, 0, 0, 0.08);
+  --color-shadow-heavy: rgba(0, 0, 0, 0.1);
+  --color-shadow-primary: rgba(37, 99, 235, 0.2);
+  --color-shadow-primary-subtle: rgba(37, 99, 235, 0.05);
+
+  // ---------------------------------------------------------------------------
+  // Background Tints
+  // ---------------------------------------------------------------------------
+  --color-bg-tint-primary: rgba(37, 99, 235, 0.04);
+  --color-bg-tint-purple: rgba(124, 58, 237, 0.04);
+  --color-bg-hover: rgba(0, 0, 0, 0.04);
+  --color-bg-active: rgba(37, 99, 235, 0.08);
+
+  // ---------------------------------------------------------------------------
+  // PrimeVue Theme Token Fallbacks
+  // Provide fallback values for PrimeVue design tokens to ensure proper styling
+  // even if PrimeVue CSS fails to load
+  // ---------------------------------------------------------------------------
+  --p-text-color: var(--color-text-primary);
+  --p-text-muted-color: var(--color-gray);
+  --p-surface-card: var(--color-white);
+  --p-surface-ground: var(--color-surface-ground);
+  --p-surface-border: var(--color-border);
+  --p-surface-hover: var(--color-bg-hover);
+  --p-primary-color: var(--color-brand-primary);
+  --p-primary-50: var(--color-bg-active);
+  --p-red-500: #ef4444;
+
+  // ---------------------------------------------------------------------------
+  // Sport Colors
+  // ---------------------------------------------------------------------------
+  --color-sport-soccer: #10b981;
+  --color-sport-basketball: #f59e0b;
+  --color-sport-motorsport: #ef4444;
+  --color-sport-baseball: #3b82f6;
+  --color-sport-hockey: #6366f1;
+  --color-sport-fighting: #ec4899;
+  --color-sport-tennis: #14b8a6;
+  --color-sport-golf: #84cc16;
+  --color-sport-cycling: #f97316;
+  --color-sport-american-football: #7c3aed;
+  --color-sport-ice-hockey: #06b6d4;
+  --color-sport-rugby: #a855f7;
+  --color-sport-cricket: #eab308;
+  --color-sport-esports: #8b5cf6;
+  --color-sport-default: #6b7280;
+
+  // ---------------------------------------------------------------------------
+  // Chart Colors
+  // ---------------------------------------------------------------------------
+  --color-chart-tick: #94a3b8;
+  --color-chart-grid: rgba(0, 0, 0, 0.05);
+}
+
+// =============================================================================
+// Dark Mode Overrides
+// =============================================================================
+html.dark {
+  // ---------------------------------------------------------------------------
+  // Brand Colors (slightly brighter for dark backgrounds)
+  // ---------------------------------------------------------------------------
+  --color-brand-dark: #93c5fd;
+  --color-brand-primary: #60a5fa;
+  --color-brand-purple: #a78bfa;
+  --color-brand-emerald: #34d399;
+  --color-brand-amber: #fbbf24;
+  --color-brand-red: #f87171;
+
+  // ---------------------------------------------------------------------------
+  // Neutral Colors
+  // ---------------------------------------------------------------------------
+  --color-white: #2d2d42;
+  --color-gray: #9ca3af;
+  --color-surface-ground: #1a1a24;
+  --color-text-primary: #e4e4e7;
+  --color-border: #3d3d4e;
+
+  // ---------------------------------------------------------------------------
+  // Shadow & Overlay Colors
+  // ---------------------------------------------------------------------------
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-shadow-heavy: rgba(0, 0, 0, 0.4);
+  --color-shadow-primary: rgba(96, 165, 250, 0.15);
+  --color-shadow-primary-subtle: rgba(96, 165, 250, 0.08);
+
+  // ---------------------------------------------------------------------------
+  // Background Tints
+  // ---------------------------------------------------------------------------
+  --color-bg-tint-primary: rgba(96, 165, 250, 0.06);
+  --color-bg-tint-purple: rgba(167, 139, 250, 0.06);
+  --color-bg-hover: rgba(255, 255, 255, 0.08);
+  --color-bg-active: rgba(96, 165, 250, 0.2);
+
+  // ---------------------------------------------------------------------------
+  // Chart Colors
+  // ---------------------------------------------------------------------------
+  --color-chart-tick: #64748b;
+  --color-chart-grid: rgba(255, 255, 255, 0.06);
+
+}

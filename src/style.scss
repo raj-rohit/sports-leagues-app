@@ -1,0 +1,37 @@
+@use 'styles/variables';
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overscroll-behavior: none;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overscroll-behavior: none;
+  background: var(--p-surface-ground, var(--color-surface-ground));
+  background-image:
+    radial-gradient(ellipse at top left, var(--color-bg-tint-primary), transparent 50%),
+    radial-gradient(ellipse at bottom right, var(--color-bg-tint-purple), transparent 50%);
+  color: var(--p-text-color, var(--color-text-primary));
+}
+
+#app {
+  width: 100%;
+}
