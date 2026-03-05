@@ -2,6 +2,8 @@
 
 A single-page application that consumes TheSportsDB API to display sports leagues with filtering and season badge viewing.
 
+**[Live Demo](https://sports-leagues-app.vercel.app)**
+
 ## Setup
 
 ```bash
